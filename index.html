@@ -7,13 +7,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <title>Stx Store | Gaming</title>
+  <title>STX Store | Games</title>
 </head>
 <body>
   <header class="headerContainer">
     <div class="header">
-      <a href="index.html" class="logo" aria-label="Stx Store home">
-        <img src="Images/Gemini_Generated_Image_d9a81e7644e3f9ed.png" alt="Stx Store logo">
+      <a href="index.html" class="logo" aria-label="STX Store home">
+        <img src="Images/stx-logo.png" alt="STX Store logo">
       </a>
       <nav class="headerLinks" aria-label="Main navigation">
         <a href="index.html">Home</a>
@@ -29,18 +29,18 @@
     <section class="landingPageContainer">
       <div class="landingPage">
         <div class="leftSide">
-          <p class="welcome">Welcome to STX Store</p>
-          <h1 class="slogan">ELDEN RING</h1>
-          <p class="description">Browse Games, select a game, reflect your personality and identity, shine within your community.</p>
-          <form class="searchBar" action="#trending" method="get">
+          <p class="welcome">Welcome to the STX Store</p>
+          <h1 class="slogan">Let's begin your adventure.</h1>
+          <p class="description">Featured game: Batman: Arkham Asylum</p>
+          <form class="searchBar" id="gameSearch">
             <input type="search" name="game" placeholder="Search games..." aria-label="Search games">
             <button class="btn searchBtn" type="submit">Search now</button>
           </form>
         </div>
-        <div class="imageContainer">
-          <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043" alt="Elden Ring game artwork">
-          <span class="heroGameName">ELDEN RING</span>
-        </div>
+        <figure class="imageContainer">
+          <img src="Images/batman-arkham-asylum.jpg" alt="Batman: Arkham Asylum game poster">
+          <figcaption class="heroGameName">Batman: Arkham Asylum</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -51,28 +51,20 @@
         <a class="btn" href="#most-played">View all</a>
       </div>
       <div class="trendingCard">
-        <article class="card">
-          <a class="posterLink" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener noreferrer">
-            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="Elden Ring poster" loading="lazy">
-          </a>
-          <div class="cardInfo"><div><p>Action RPG</p><h3>ELDEN RING</h3></div><a class="icon" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener noreferrer" aria-label="View ELDEN RING on Steam">↗</a></div>
+        <article class="card" data-game-card>
+          <a class="posterLink" href="https://store.steampowered.com/app/35140/Batman_Arkham_Asylum_GOTY/" target="_blank" rel="noopener noreferrer"><img src="Images/batman-arkham-asylum.jpg" alt="Batman: Arkham Asylum poster" loading="lazy"></a>
+          <div class="cardInfo"><div><p>Action</p><h3>Batman: Arkham Asylum</h3></div><a class="icon" href="https://store.steampowered.com/app/35140/Batman_Arkham_Asylum_GOTY/" target="_blank" rel="noopener noreferrer" aria-label="View Batman: Arkham Asylum on Steam">↗</a></div>
         </article>
-        <article class="card">
-          <a class="posterLink" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer">
-            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Hades poster" loading="lazy">
-          </a>
+        <article class="card" data-game-card>
+          <a class="posterLink" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Hades poster" loading="lazy"></a>
           <div class="cardInfo"><div><p>Roguelike</p><h3>Hades</h3></div><a class="icon" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer" aria-label="View Hades on Steam">↗</a></div>
         </article>
-        <article class="card">
-          <a class="posterLink" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer">
-            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077 poster" loading="lazy">
-          </a>
+        <article class="card" data-game-card>
+          <a class="posterLink" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077 poster" loading="lazy"></a>
           <div class="cardInfo"><div><p>Action RPG</p><h3>Cyberpunk 2077</h3></div><a class="icon" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer" aria-label="View Cyberpunk 2077 on Steam">↗</a></div>
         </article>
-        <article class="card">
-          <a class="posterLink" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer">
-            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="The Witcher 3 Wild Hunt poster" loading="lazy">
-          </a>
+        <article class="card" data-game-card>
+          <a class="posterLink" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="The Witcher 3: Wild Hunt poster" loading="lazy"></a>
           <div class="cardInfo"><div><p>Action RPG</p><h3>The Witcher 3: Wild Hunt</h3></div><a class="icon" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer" aria-label="View The Witcher 3: Wild Hunt on Steam">↗</a></div>
         </article>
       </div>
@@ -83,12 +75,12 @@
         <p class="sectionLabel">Top games</p>
         <div class="sectionHeader"><h2>Most Played</h2><a class="btn" href="#categories">View all</a></div>
         <div class="mostCards">
-          <article class="card"><a class="posterLink" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="Elden Ring poster" loading="lazy"></a><div class="cardInfo"><p>Action RPG</p><h3>ELDEN RING</h3><a class="btn" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
-          <article class="card"><a class="posterLink" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Hades poster" loading="lazy"></a><div class="cardInfo"><p>Roguelike</p><h3>Hades</h3><a class="btn" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
-          <article class="card"><a class="posterLink" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077 poster" loading="lazy"></a><div class="cardInfo"><p>Action RPG</p><h3>Cyberpunk 2077</h3><a class="btn" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
-          <article class="card"><a class="posterLink" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="The Witcher 3 Wild Hunt poster" loading="lazy"></a><div class="cardInfo"><p>Action RPG</p><h3>The Witcher 3: Wild Hunt</h3><a class="btn" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
-          <article class="card"><a class="posterLink" href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="Baldur's Gate 3 poster" loading="lazy"></a><div class="cardInfo"><p>RPG</p><h3>Baldur's Gate 3</h3><a class="btn" href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
-          <article class="card"><a class="posterLink" href="https://store.steampowered.com/app/367520/Hollow_Knight/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg" alt="Hollow Knight poster" loading="lazy"></a><div class="cardInfo"><p>Metroidvania</p><h3>Hollow Knight</h3><a class="btn" href="https://store.steampowered.com/app/367520/Hollow_Knight/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
+          <article class="card" data-game-card><a class="posterLink" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="ELDEN RING poster" loading="lazy"></a><div class="cardInfo"><p>Action RPG</p><h3>ELDEN RING</h3><a class="btn" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
+          <article class="card" data-game-card><a class="posterLink" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Hades poster" loading="lazy"></a><div class="cardInfo"><p>Roguelike</p><h3>Hades</h3><a class="btn" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
+          <article class="card" data-game-card><a class="posterLink" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077 poster" loading="lazy"></a><div class="cardInfo"><p>Action RPG</p><h3>Cyberpunk 2077</h3><a class="btn" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
+          <article class="card" data-game-card><a class="posterLink" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="The Witcher 3: Wild Hunt poster" loading="lazy"></a><div class="cardInfo"><p>Action RPG</p><h3>The Witcher 3: Wild Hunt</h3><a class="btn" href="https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
+          <article class="card" data-game-card><a class="posterLink" href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="Baldur's Gate 3 poster" loading="lazy"></a><div class="cardInfo"><p>RPG</p><h3>Baldur's Gate 3</h3><a class="btn" href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
+          <article class="card" data-game-card><a class="posterLink" href="https://store.steampowered.com/app/367520/Hollow_Knight/" target="_blank" rel="noopener noreferrer"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg" alt="Hollow Knight poster" loading="lazy"></a><div class="cardInfo"><p>Metroidvania</p><h3>Hollow Knight</h3><a class="btn" href="https://store.steampowered.com/app/367520/Hollow_Knight/" target="_blank" rel="noopener noreferrer">Explore</a></div></article>
         </div>
       </div>
     </section>
@@ -109,7 +101,23 @@
   </main>
 
   <footer class="footerContainer">
-    <div class="footer">Copyright 2026 Stx Store. All rights reserved.</div>
+    <div class="footer">Copyright 2026 STX Store. All rights reserved.</div>
   </footer>
+
+  <script>
+    const searchForm = document.querySelector("#gameSearch");
+    const gameCards = document.querySelectorAll("[data-game-card]");
+
+    searchForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const query = new FormData(searchForm).get("game").trim().toLowerCase();
+
+      gameCards.forEach((card) => {
+        card.hidden = !card.textContent.toLowerCase().includes(query);
+      });
+
+      document.querySelector("#trending").scrollIntoView({ behavior: "smooth" });
+    });
+  </script>
 </body>
 </html>
